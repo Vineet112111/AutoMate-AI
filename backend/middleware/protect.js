@@ -27,6 +27,7 @@ export const protect = async (req, res, next) => {
         message: "Invalid authentication token.",
       });
     }
+    
 
     // Fetch current user from MongoDB
     const user = await User.findById(decoded.userId);
